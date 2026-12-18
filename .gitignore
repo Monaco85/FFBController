@@ -1,0 +1,5 @@
+stl_v3/
+__pycache__/
+*.png.tmp
+cad/rast
+build/
