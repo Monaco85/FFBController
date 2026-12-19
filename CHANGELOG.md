@@ -3,6 +3,10 @@
 Jeder Stand hat eine eigene Nummer. Die STL-Dateien tragen die Version, in der sich das Teil zuletzt geändert hat
 (z. B. `griff_v3.5.stl`). Gleiche Nummer = gleiches Teil, nicht neu drucken.
 
+## v3.21 (19.12.2026)
+- Akku-Bodenplatte: Tasche für den Steckerkörper (12,6 x 5,6 mm) durch die Platte mit Einführfase unten, damit der Ladestecker weiter rein geht.
+- Neu drucken: **akku_bodenplatte**
+
 ## v3.20 (19.12.2026)
 - Akku-Bodenplatte nur noch 1,2 mm statt 4 mm dick (Oberseite bleibt gleich), damit der USB-C-Ladestecker bis in die Buchse reicht.
   Die Schraubenköpfe stehen unten über (gewollt).

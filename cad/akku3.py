@@ -204,3 +204,12 @@ def bodenplatte2(t=1.2):
     p -= slab(rrect(-USB_RC[0]/2-0.3, USB_RC[0]/2+0.3, uy-USB_RC[1]/2-0.3, uy+USB_RC[1]/2+0.3, 1.3), zb-1, 0)
     for (x, y) in PLATE_BOSSES: p -= zcyl(1.7, zb-1, 0, x, y, 32)
     return p
+
+def bodenplatte3(t=1.2):
+    """v3.21: wie v3.20, aber Tasche für den Steckerkörper (11x4 + Luft) durch die ganze Platte, mit Einführfase."""
+    p = bodenplatte2(t)
+    uy = RY - W - 0.2 - USB_RC[1]/2
+    z1 = zb + BOT; z0 = z1 - t
+    pocket = slab(rrect(-6.3, 6.3, uy-2.8, uy+2.8, 1.8), z0-1, z1+0.01)
+    cham = Manifold.batch_hull([slab(rrect(-7.1, 7.1, uy-3.6, uy+3.6, 2.4), z0-0.01, z0), slab(rrect(-6.3, 6.3, uy-2.8, uy+2.8, 1.8), z0+0.8, z0+0.81)])
+    return p - pocket - cham
