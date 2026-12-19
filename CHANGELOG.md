@@ -3,6 +3,11 @@
 Jeder Stand hat eine eigene Nummer. Die STL-Dateien tragen die Version, in der sich das Teil zuletzt geändert hat
 (z. B. `griff_v3.5.stl`). Gleiche Nummer = gleiches Teil, nicht neu drucken.
 
+## v3.20 (19.12.2026)
+- Akku-Bodenplatte nur noch 1,2 mm statt 4 mm dick (Oberseite bleibt gleich), damit der USB-C-Ladestecker bis in die Buchse reicht.
+  Die Schraubenköpfe stehen unten über (gewollt).
+- Neu drucken: **akku_bodenplatte**
+
 ## v3.19 (19.12.2026)
 - Akku-Klammer folgt jetzt der Griffkontur (gleiche Eckradien wie Griff/Knauf), 2,6 statt 2,2 mm Wand, gerundete Kanten.
   Durch die runden Ecken biegt sie sich beim Aufschieben nicht mehr nach außen auf. Flach drucken.

@@ -189,3 +189,18 @@ def klammer2():
     ybo = -(RY + 1.5 + U_GAP + T)
     u -= Manifold.cylinder(T+4, 6.0, 6.0, 48).rotate([90, 0, 0]).translate([0, ybo+0.9, (zt+zbk)/2]) ^ box(-7, 7, ybo-1, ybo+1.0, -50, 50)
     return u
+
+def bodenplatte2(t=1.2):
+    """v3.20: dünne Bodenplatte (t mm), damit der Ladestecker ganz in die Modulbuchse reicht. Schraubenköpfe stehen unten über."""
+    z1 = zb + BOT; z0 = z1 - t
+    knob = Manifold.batch_hull([slab(rr(1.5), zb, zb+1.5), slab(rr(0), zb+6.0, zb+6.01)])
+    p = knob ^ slab(rr(3), z0, z1)
+    lip = slab(rr(-W-0.25, 9.0-W-0.25), z1-0.01, z1+2.0) - slab(rr(-W-1.6, 9.0-W-1.6), zb, 0)
+    for (x, y) in PLATE_BOSSES: lip -= zcyl(4.1, zb, 0, x, y)
+    lip -= box(-AK[0]/2-1.0, AK[0]/2+1.0, -RY, -RY+W+AK[1]+1.5, zb, 0)
+    lip -= box(-MOD[0]/2-3.0, MOD[0]/2+3.0, 6.0, RY, zb, 0)
+    p += lip
+    uy = RY - W - 0.2 - USB_RC[1]/2
+    p -= slab(rrect(-USB_RC[0]/2-0.3, USB_RC[0]/2+0.3, uy-USB_RC[1]/2-0.3, uy+USB_RC[1]/2+0.3, 1.3), zb-1, 0)
+    for (x, y) in PLATE_BOSSES: p -= zcyl(1.7, zb-1, 0, x, y, 32)
+    return p

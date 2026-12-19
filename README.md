@@ -7,7 +7,7 @@ normaler Bluetooth-Gamecontroller.
 
 ![Controller mit Akku-Pack](docs/bilder/controller.png)
 
-**Aktueller Stand: v3.19.** Jede Änderung steht in der [CHANGELOG.md](CHANGELOG.md).
+**Aktueller Stand: v3.20.** Jede Änderung steht in der [CHANGELOG.md](CHANGELOG.md).
 Eine bebilderte Schritt-für-Schritt-Bauanleitung gibt es hier:
 [Bauanleitung (Folien)](https://claude.ai/artifact/SsWC4k4svk97A6t3nozcHb).
 
