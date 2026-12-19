@@ -7,7 +7,7 @@ normaler Bluetooth-Gamecontroller.
 
 ![Controller mit Akku-Pack](docs/bilder/controller.png)
 
-**Aktueller Stand: v3.18.** Jede Änderung steht in der [CHANGELOG.md](CHANGELOG.md).
+**Aktueller Stand: v3.19.** Jede Änderung steht in der [CHANGELOG.md](CHANGELOG.md).
 Eine bebilderte Schritt-für-Schritt-Bauanleitung gibt es hier:
 [Bauanleitung (Folien)](https://claude.ai/artifact/SsWC4k4svk97A6t3nozcHb).
 
@@ -47,7 +47,7 @@ Eine bebilderte Schritt-für-Schritt-Bauanleitung gibt es hier:
 | abzug, schlitten, tasterkappe (2×) | PLA | Tasterkappen v3.18 für flache Taster mit der Kuppe nach unten drucken |
 | tpu_block_weich / _mittel / _hart | **TPU 85A**, 100 % Füllung | eine Variante, „mittel“ zum Anfangen |
 | tasterschuh_links / _rechts | PLA | Nachrüstteil, wird auf die Tasterhalter geklebt |
-| akku_gehaeuse, akku_bodenplatte, akku_klammer | PLA | nur für den Akku-Pack; die Klammer mit dem Rücken aufs Bett |
+| akku_gehaeuse, akku_bodenplatte, akku_klammer | PLA | nur für den Akku-Pack; die Klammer flach drucken |
 
 Tasterkappen gibt es in drei Ausführungen:
 

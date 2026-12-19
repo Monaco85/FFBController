@@ -3,6 +3,11 @@
 Jeder Stand hat eine eigene Nummer. Die STL-Dateien tragen die Version, in der sich das Teil zuletzt geändert hat
 (z. B. `griff_v3.5.stl`). Gleiche Nummer = gleiches Teil, nicht neu drucken.
 
+## v3.19 (19.12.2026)
+- Akku-Klammer folgt jetzt der Griffkontur (gleiche Eckradien wie Griff/Knauf), 2,6 statt 2,2 mm Wand, gerundete Kanten.
+  Durch die runden Ecken biegt sie sich beim Aufschieben nicht mehr nach außen auf. Flach drucken.
+- Neu drucken: **akku_klammer**
+
 ## v3.18 (18.12.2026) – Tasterkappen für flachere Taster
 - Für Taster 6 × 6 × 4,3 mm bzw. 6 × 6 × 4 mm (kürzerer Stößel): Tasterkappe mit Stößel innen (Ø 3,2, 0,7 bzw. 1,0 mm lang).
   Sonst unverändert; Halter, Tasterschuh und Getriebeplatte passen. Mit Kuppe nach unten drucken.

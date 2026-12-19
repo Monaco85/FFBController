@@ -164,3 +164,28 @@ def klammer():
     # Griffmulde hinten
     u -= Manifold.cylinder(U_T+2, 5.0, 5.0, 48).rotate([90, 0, 0]).translate([0, ybo-1, (zt+zbk)/2]) ^ box(-6, 6, ybo-1, ybo+0.8, -50, 50)
     return u
+
+def klammer2():
+    """v3.19: Klammer folgt der Griffkontur (gleiche Eckradien), 2,6 mm Wand, Kanten gerundet."""
+    T = 2.6
+    zt = G_CAP[1] + 1.2; zbk = G_PACK[0] - 1.2
+    yf = G_END - 0.3
+    inner = rr(1.5 + U_GAP)
+    def ring(d0, d1, z0, z1):
+        return slab(rr(1.5+U_GAP+d1), z0, z1) - slab(rr(1.5+U_GAP+d0), z0-1, z1+1)
+    # Mantel mit gerundeten Ober-/Unterkanten (3 Stufen Fase-Annäherung)
+    u = ring(0, T, zbk+0.8, zt-0.8)
+    u += Manifold.batch_hull([slab(rr(1.5+U_GAP+T-0.8), zt-0.01, zt), slab(rr(1.5+U_GAP+T), zt-0.8, zt-0.79)]) - slab(inner, zbk-5, zt+5)
+    u += Manifold.batch_hull([slab(rr(1.5+U_GAP+T-0.8), zbk, zbk+0.01), slab(rr(1.5+U_GAP+T), zbk+0.79, zbk+0.8)]) - slab(inner, zbk-5, zt+5)
+    u = u ^ box(-50, 50, -50, yf, zbk-1, zt+1)                       # vorne offen
+    # vordere Enden abrunden
+    xi = RX + 1.5 + U_GAP
+    for s in (1, -1):
+        for (g0, g1) in (G_CAP, G_PACK):
+            zc = (g0 + g1)/2
+            u += box(*sorted((s*(xi-RIB_D), s*(xi+0.5))), -RY-6, yf, zc-RIB_H/2, zc+RIB_H/2) ^ slab(rr(1.5+U_GAP+1.0), zbk, zt)
+        u += Manifold.sphere(0.45, 16).translate([s*(RX+1.5-0.5), G_END-4.0, G_CAP[1]+0.05]) ^ box(-50, 50, -50, 50, G_CAP[1]-0.5, 50)
+    # Griffmulde hinten
+    ybo = -(RY + 1.5 + U_GAP + T)
+    u -= Manifold.cylinder(T+4, 6.0, 6.0, 48).rotate([90, 0, 0]).translate([0, ybo+0.9, (zt+zbk)/2]) ^ box(-7, 7, ybo-1, ybo+1.0, -50, 50)
+    return u
