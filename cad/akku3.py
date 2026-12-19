@@ -213,3 +213,10 @@ def bodenplatte3(t=1.2):
     pocket = slab(rrect(-6.3, 6.3, uy-2.8, uy+2.8, 1.8), z0-1, z1+0.01)
     cham = Manifold.batch_hull([slab(rrect(-7.1, 7.1, uy-3.6, uy+3.6, 2.4), z0-0.01, z0), slab(rrect(-6.3, 6.3, uy-2.8, uy+2.8, 1.8), z0+0.8, z0+0.81)])
     return p - pocket - cham
+
+def bodendeckel2():
+    """v3.22: wie bodendeckel, plus 2 mm tiefe Vertiefung unten rund um das USB-Fenster (2 mm umlaufend, R2) für den Kabelstecker."""
+    c = bodendeckel()
+    bx, by, _ = PLUG_BODY
+    r = slab(rrect(-bx/2-2.4, bx/2+2.4, PLUG_Y-by/2-2.4, PLUG_Y+by/2+2.4, 2.0), -CAPX-1, -CAPX+2.0)
+    return c - r

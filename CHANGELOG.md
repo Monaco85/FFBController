@@ -3,6 +3,10 @@
 Jeder Stand hat eine eigene Nummer. Die STL-Dateien tragen die Version, in der sich das Teil zuletzt geändert hat
 (z. B. `griff_v3.5.stl`). Gleiche Nummer = gleiches Teil, nicht neu drucken.
 
+## v3.22 (19.12.2026)
+- Bodendeckel (Griff): unten 2 mm tiefe Vertiefung rund um das USB-Fenster (2 mm umlaufend, Radius 2 mm), damit das USB-C-Kabel ohne Akkupack wieder reinpasst.
+- Neu drucken: **bodendeckel**
+
 ## v3.21 (19.12.2026)
 - Akku-Bodenplatte: Tasche für den Steckerkörper (12,6 x 5,6 mm) durch die Platte mit Einführfase unten, damit der Ladestecker weiter rein geht.
 - Neu drucken: **akku_bodenplatte**
